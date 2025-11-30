@@ -1,0 +1,4 @@
+12987:rusia:6.0
+127839:estados unidos:5.0
+98234:peru:18.0
+chile:chile:8.0

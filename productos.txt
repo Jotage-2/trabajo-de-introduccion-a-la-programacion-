@@ -1,0 +1,3 @@
+12678:cepillo:2.8:353
+109823:jabon de mano:4.0:245
+098123:jabon de cara:12.9:375
